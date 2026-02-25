@@ -1,0 +1,4 @@
+gradio
+language-tool-python
+transformers
+torch
